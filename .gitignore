@@ -1,0 +1,10 @@
+*.exe
+*.out
+*.o
+*.class
+*.pyc
+__pycache__/
+.vscode/
+.env
+input.txt
+output.txt
