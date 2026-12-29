@@ -8,4 +8,4 @@ __pycache__/
 .env
 input.txt
 output.txt
-.py
+*.py
